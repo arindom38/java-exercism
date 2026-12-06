@@ -1,0 +1,32 @@
+# ---- macOS ----
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# ---- IntelliJ IDEA ----
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# ---- VS Code / Eclipse ----
+.vscode/
+.classpath
+.project
+.settings/
+bin/
+
+# ---- Gradle ----
+.gradle/
+build/
+
+# ---- Java build output ----
+*.class
+*.jar
+!gradle-wrapper.jar
+*.war
+*.ear
+*.log
+hs_err_pid*
